@@ -10,9 +10,9 @@ api.interceptors.request.use(config => {
 });
 
 const BASE = {
-    AUTH: 'http://localhost:8080/api/auth',
-    STUDENT: 'http://localhost:8081/api/students',
-    EVENT: 'http://localhost:8083/api/events'
+    AUTH: `${import.meta.env.VITE_AUTH_URL}/api/auth`,
+    STUDENT: `${import.meta.env.VITE_STUDENT_URL}/api/students`,
+    EVENT: `${import.meta.env.VITE_EVENT_URL}/api/events`
 };
 
 export default function App() {
